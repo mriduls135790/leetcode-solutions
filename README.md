@@ -107,6 +107,7 @@
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/mriduls135790/leetcode-solutions/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/mriduls135790/leetcode-solutions/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/mriduls135790/leetcode-solutions/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3842-toggle-light-bulbs](https://github.com/mriduls135790/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 | [3886-sum-of-sortable-integers](https://github.com/mriduls135790/leetcode-solutions/tree/master/3886-sum-of-sortable-integers) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/mriduls135790/leetcode-solutions/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 ## Hash Table
@@ -122,6 +123,7 @@
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/mriduls135790/leetcode-solutions/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/mriduls135790/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/mriduls135790/leetcode-solutions/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
+| [3842-toggle-light-bulbs](https://github.com/mriduls135790/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Kosaraju's Algorithm
 |  |
 | ------- |
@@ -256,6 +258,7 @@
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/mriduls135790/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/mriduls135790/leetcode-solutions/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/mriduls135790/leetcode-solutions/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3842-toggle-light-bulbs](https://github.com/mriduls135790/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 | [3886-sum-of-sortable-integers](https://github.com/mriduls135790/leetcode-solutions/tree/master/3886-sum-of-sortable-integers) |
 ## Two Pointers
 |  |
@@ -336,6 +339,7 @@
 | ------- |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/mriduls135790/leetcode-solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/mriduls135790/leetcode-solutions/tree/master/3360-stone-removal-game) |
+| [3842-toggle-light-bulbs](https://github.com/mriduls135790/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Number Theory
 |  |
 | ------- |
